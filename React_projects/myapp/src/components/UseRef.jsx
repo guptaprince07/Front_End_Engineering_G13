@@ -16,19 +16,26 @@
 //     )
 // }
 
-function HiddenCounter(){
-    const countRef=useRef(0);
+import { useRef, useEffect } from "react";
 
-    useEffect(()=>{console.log('re-render....')});
-    function incr(){
+function HiddenCounter() {
+    const countRef = useRef(0);
+
+    useEffect(() => {
+        console.log('re-render');
+    });
+
+    function iner() {
         countRef.current++;
         console.log(countRef.current);
     }
+
     return (
         <>
-        <button onClick={incr}>Increment</button>
-        <h3>{countRef.current}</h3>
+            <button onClick={iner}>Increment</button>
+            <h3>{countRef.current}</h3>
         </>
     );
 }
-export default HiddenCounter
+
+export default HiddenCounter;
