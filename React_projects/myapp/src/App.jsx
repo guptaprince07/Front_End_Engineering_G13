@@ -25,7 +25,7 @@
 // import Contact from './pages/Contact';
 
 
-// import React from 'react'
+ import React from 'react'
 // import Navbar1 from "./components/Navbar1";
 // import StudentInfo from "./components/StudentInfo";
 // function App() {
@@ -50,7 +50,7 @@
 
 // export default App
 
-import React from 'react';
+//import React from 'react';
 // import AgeGraph from './components/AgeGraph'; // Adjust path if it's inside a components folder (e.g., './components/AgeGraph')
 
 // function App() {
@@ -79,11 +79,20 @@ import React from 'react';
 // import Toggle from './components/TextChange'; 
 
 // import Counter from './components/Count';
-import ArrayData from './components/ArrayData';
-function App() {
+// import ArrayData from './components/ArrayData';
+// function App() {
+//   return (
+//     <div>
+//       <ArrayData />
+//     </div>
+//   );
+// }
+
+import UseRef from './components/UseRef';
+function App(){
   return (
     <div>
-      <ArrayData />
+      <UseRef />
     </div>
   );
 }
