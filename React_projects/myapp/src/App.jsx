@@ -88,11 +88,20 @@
 //   );
 // }
 
-import UseRef from './components/UseRef';
+// import UseRef from './components/UseRef';
+// function App(){
+//   return (
+//     <div>
+//       <UseRef />
+//     </div>
+//   );
+// }
+
+import FocusInput from './components/Focus';
 function App(){
   return (
     <div>
-      <UseRef />
+      <FocusInput />
     </div>
   );
 }
