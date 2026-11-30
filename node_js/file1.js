@@ -10,8 +10,12 @@ const prompt=require(`prompt-sync`)();
 // const name=prompt('What is your name?');
 // console.log(`Welcome ${name} !`);
 
-const name=prompt('enter any number');
+
+function table(){
+    const name=prompt('enter any number');
 for(let i=0;i<=10;i++){
     console.log(`${name} X ${i}=${name*i}`);
     console.log();
 }
+}
+table();
