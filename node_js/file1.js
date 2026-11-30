@@ -11,11 +11,18 @@ const prompt=require(`prompt-sync`)();
 // console.log(`Welcome ${name} !`);
 
 
-function table(){
-    const name=prompt('enter any number');
-for(let i=0;i<=10;i++){
-    console.log(`${name} X ${i}=${name*i}`);
-    console.log();
+// function table(){
+//     const name=prompt('enter any number');
+// for(let i=0;i<=10;i++){
+//     console.log(`${name} X ${i}=${name*i}`);
+//     console.log();
+// }
+// }
+// table();
+
+var fs=require("fs");
+
+function readData(err,data){
+    console.log(data);
 }
-}
-table();
+fs.readFile('data.json','utf8',readData);
