@@ -91,8 +91,19 @@ const prompt=require(`prompt-sync`)();
 //     console.log("hey ! appears aftr 3 secs..");
 // },3000);
 
-var rec=function(){
-    console.log("hey! rec printing ...");
-    setTimeout(rec,1000);
-}
-rec();
+// var rec=function(){
+//     console.log("hey! rec printing ...");
+//     setTimeout(rec,1000);
+// }
+// rec();
+
+// setInterval(() => {
+//   console.clear();
+//   const now = new Date();
+//   console.log(now.toLocaleTimeString());
+// }, 1000);
+
+setInterval(() => {
+  const time = new Date().toLocaleTimeString();
+  process.stdout.write(`\r${time}`);
+}, 1000);
