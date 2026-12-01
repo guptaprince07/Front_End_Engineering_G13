@@ -58,22 +58,29 @@ const prompt=require(`prompt-sync`)();
 //   }
 // });
 
-const fs=require("fs");
-function table() {
-  const num = Number(prompt("enter any number: "));
-  let output = "\n";
+// const fs=require("fs");
+// function table() {
+//   const num = Number(prompt("enter any number: "));
+//   let output = "\n";
 
-  for (let i = 0; i <= 10; i++) {
-    output += `${num} X ${i} = ${num * i}\n`;
-  }
+//   for (let i = 0; i <= 10; i++) {
+//     output += `${num} X ${i} = ${num * i}\n`;
+//   }
 
-  fs.appendFile("sample.txt", output, "utf8", function (err) {
-    if (err) {
-      throw err;
-    }
-    console.log("data has been appended!");
-  });
+//   fs.appendFile("sample.txt", output, "utf8", function (err) {
+//     if (err) {
+//       throw err;
+//     }
+//     console.log("data has been appended!");
+//   });
 
-  return output;
-}
-table();
+//   return output;
+// }
+// table();
+
+var i=0;
+console.log(i);
+setInterval(function(){
+    i++;
+    console.log(i);
+},1000);
