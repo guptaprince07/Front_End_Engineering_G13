@@ -80,7 +80,9 @@ const prompt=require(`prompt-sync`)();
 
 var i=0;
 console.log(i);
-setInterval(function(){
+const timer=setInterval(function(){
     i++;
     console.log(i);
+    if(i==5){
+    clearInterval(timer);}
 },1000);
