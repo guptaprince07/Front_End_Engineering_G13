@@ -29,7 +29,20 @@ const prompt=require(`prompt-sync`)();
 
 var fs=require("fs");
 
-var writeStream=fs.createWriteStream("sample.txt");
-writeStream.write("Hii,this is simple text file.\n");
-writeStream.write("Thank you");
+// var writeStream=fs.createWriteStream("sample.txt");
+// writeStream.write("Hii,this is simple text file.\n");
+// writeStream.write("Thank you");
+// writeStream.end();
+
+function table(){
+    const name=prompt('enter any number');
+    let output="";
+for(let i=0;i<=10;i++){
+    output+=`${name} X ${i}=${name*i}\n`;
+}
+return output;
+}
+
+var writeStream=fs.createWriteStream("table.txt");
+writeStream.write(table());
 writeStream.end();
