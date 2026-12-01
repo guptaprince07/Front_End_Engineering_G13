@@ -27,22 +27,33 @@ const prompt=require(`prompt-sync`)();
 // }
 // fs.readFile('data.json','utf8',readData);
 
-var fs=require("fs");
+//var fs=require("fs");
 
-// var writeStream=fs.createWriteStream("sample.txt");
+ //var writeStream=fs.createWriteStream("sample.txt");
 // writeStream.write("Hii,this is simple text file.\n");
 // writeStream.write("Thank you");
 // writeStream.end();
 
-function table(){
-    const name=prompt('enter any number');
-    let output="";
-for(let i=0;i<=10;i++){
-    output+=`${name} X ${i}=${name*i}\n`;
-}
-return output;
-}
+// function table(){
+//     const name=prompt('enter any number');
+//     let output="";
+// for(let i=0;i<=10;i++){
+//     output+=`${name} X ${i}=${name*i}\n`;
+// }
+// return output;
+// }
 
-var writeStream=fs.createWriteStream("table.txt");
-writeStream.write(table());
-writeStream.end();
+// var writeStream=fs.createWriteStream("table.txt");
+// writeStream.write(table());
+// writeStream.end();
+
+const fs = require("fs");
+const data = "\nAdd this line to the file";
+
+fs.appendFile("sample.txt", data, "utf8", function (err) {
+  if (err) {
+    throw err;
+  } else {
+    console.log("Data is appended to file successfully!");
+  }
+});
