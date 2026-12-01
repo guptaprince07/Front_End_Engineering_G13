@@ -47,13 +47,33 @@ const prompt=require(`prompt-sync`)();
 // writeStream.write(table());
 // writeStream.end();
 
-const fs = require("fs");
-const data = "\nAdd this line to the file";
+// const fs = require("fs");
+// const data = "\nAdd this line to the file";
 
-fs.appendFile("sample.txt", data, "utf8", function (err) {
-  if (err) {
-    throw err;
-  } else {
-    console.log("Data is appended to file successfully!");
+// fs.appendFile("sample.txt", data, "utf8", function (err) {
+//   if (err) {
+//     throw err;
+//   } else {
+//     console.log("Data is appended to file successfully!");
+//   }
+// });
+
+const fs=require("fs");
+function table() {
+  const num = Number(prompt("enter any number: "));
+  let output = "\n";
+
+  for (let i = 0; i <= 10; i++) {
+    output += `${num} X ${i} = ${num * i}\n`;
   }
-});
+
+  fs.appendFile("sample.txt", output, "utf8", function (err) {
+    if (err) {
+      throw err;
+    }
+    console.log("data has been appended!");
+  });
+
+  return output;
+}
+table();
