@@ -20,9 +20,16 @@ const prompt=require(`prompt-sync`)();
 // }
 // table();
 
+// var fs=require("fs");
+
+// function readData(err,data){
+//     console.log(data);
+// }
+// fs.readFile('data.json','utf8',readData);
+
 var fs=require("fs");
 
-function readData(err,data){
-    console.log(data);
-}
-fs.readFile('data.json','utf8',readData);
+var writeStream=fs.createWriteStream("sample.txt");
+writeStream.write("Hii,this is simple text file.\n");
+writeStream.write("Thank you");
+writeStream.end();
