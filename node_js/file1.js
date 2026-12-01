@@ -78,11 +78,15 @@ const prompt=require(`prompt-sync`)();
 // }
 // table();
 
-var i=0;
-console.log(i);
-const timer=setInterval(function(){
-    i++;
-    console.log(i);
-    if(i==5){
-    clearInterval(timer);}
-},1000);
+// var i=0;
+// console.log(i);
+// const timer=setInterval(function(){
+//     i++;
+//     console.log(i);
+//     if(i==5){
+//     clearInterval(timer);}
+// },1000);
+
+setTimeout(function(){
+    console.log("hey ! appears aftr 3 secs..");
+},3000);
