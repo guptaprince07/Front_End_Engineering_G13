@@ -117,12 +117,15 @@ const prompt=require(`prompt-sync`)();
 //     console.log(`${hh}`)
 // }
 
-function mul(){
-    const num=prompt("enter no: ");
-    let pro="";
-    for(let i=0;i<=10;i++){
-        pro+=`${num} X ${i}=${num*i}\n`;
-    }
-    console.log(pro);
-}
-mul();
+// function mul(){
+//     const num=prompt("enter no: ");
+//     let pro="";
+//     for(let i=0;i<=10;i++){
+//         pro+=`${num} X ${i}=${num*i}\n`;
+//     }
+//     console.log(pro);
+// }
+// mul();
+
+
+console.log(Math.floor(Math.random()*11));
