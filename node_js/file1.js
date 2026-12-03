@@ -130,6 +130,13 @@ const prompt=require(`prompt-sync`)();
 
 //console.log(Math.floor(Math.random()*11));
 
-let arr=['1','2','3','4','5'];
-let random=Math.floor(Math.random()*arr.length);
-console.log(arr[random]);
+// let arr=['1','2','3','4','5'];
+// let random=Math.floor(Math.random()*arr.length);
+// console.log(arr[random]);
+
+const names=['Ram','krish','Alok','Geeta','devi'];
+
+setInterval(function(){
+    var rand=Math.floor(Math.random()*names.length)
+    process.stdout.write(`${names[rand]}\r`);
+},1000);
