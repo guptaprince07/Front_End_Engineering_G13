@@ -128,4 +128,8 @@ const prompt=require(`prompt-sync`)();
 // mul();
 
 
-console.log(Math.floor(Math.random()*11));
+//console.log(Math.floor(Math.random()*11));
+
+let arr=['1','2','3','4','5'];
+let random=Math.floor(Math.random()*arr.length);
+console.log(arr[random]);
