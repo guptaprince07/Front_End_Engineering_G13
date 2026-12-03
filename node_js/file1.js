@@ -108,11 +108,21 @@ const prompt=require(`prompt-sync`)();
 //   process.stdout.write(`\r${time}`);
 // }, 1000);
 
-var time=setInterval(TimeRanges,1000);
-function timer(){
-    var d=new Date();
-    hh=d.getHours();
-    mm=d.getMinutes();
-    ss=d.getSeconds();
-    console.log(`${hh}`)
+// var time=setInterval(TimeRanges,1000);
+// function timer(){
+//     var d=new Date();
+//     hh=d.getHours();
+//     mm=d.getMinutes();
+//     ss=d.getSeconds();
+//     console.log(`${hh}`)
+// }
+
+function mul(){
+    const num=prompt("enter no: ");
+    let pro="";
+    for(let i=0;i<=10;i++){
+        pro+=`${num} X ${i}=${num*i}\n`;
+    }
+    console.log(pro);
 }
+mul();
