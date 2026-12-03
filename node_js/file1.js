@@ -103,7 +103,16 @@ const prompt=require(`prompt-sync`)();
 //   console.log(now.toLocaleTimeString());
 // }, 1000);
 
-setInterval(() => {
-  const time = new Date().toLocaleTimeString();
-  process.stdout.write(`\r${time}`);
-}, 1000);
+// setInterval(() => {
+//   const time = new Date().toLocaleTimeString();
+//   process.stdout.write(`\r${time}`);
+// }, 1000);
+
+var time=setInterval(TimeRanges,1000);
+function timer(){
+    var d=new Date();
+    hh=d.getHours();
+    mm=d.getMinutes();
+    ss=d.getSeconds();
+    console.log(`${hh}`)
+}
