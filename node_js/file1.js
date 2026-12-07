@@ -139,9 +139,8 @@ let count = 0;
 
 const timer = setInterval(function () {
   const rand = Math.floor(Math.random() * names.length);
-  const name = names[rand];
   process.stdout.write(`${name}    \r`);
-  if (name === 'Ram') {
+  if (names[rand]=== 'Ram') {
     count++;
     if (count === 2) {
       clearInterval(timer);
