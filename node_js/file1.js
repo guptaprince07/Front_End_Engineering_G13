@@ -196,4 +196,5 @@ for (let i = 1; i <= count; i++) {
   data += `user ${i}\n`;
 }
 fs.writeFileSync(filename, data, "utf8",{flag:"a"});
+// fs.writeFileSync(filename, data, "utf8",{flag:"w"});
 console.log(`Data written successfully in ${filename}\n`);
