@@ -175,5 +175,7 @@ const prompt=require(`prompt-sync`)();
 const fs=require('fs');
 var filename='sample.txt';
 
-const data=fs.readFileSync(filename,{encoding:'utf8'});
-console.log(data);
+// const data=fs.readFileSync(filename,{encoding:'utf8'});
+ const data=fs.readFileSync(filename);
+console.log(data.toString());
+//console.log(data);
