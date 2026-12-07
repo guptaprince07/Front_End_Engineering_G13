@@ -138,7 +138,7 @@ const names=['Ram','krish','Alok','Geeta','devi'];
 
 setInterval(function(){
     var rand=Math.floor(Math.random()*names.length)
-    process.stdout.write(`${names[rand]}\r`);
+    process.stdout.write(`${names[rand]}    \r`);
 },1000);
 
 // const fs=require("fs");
