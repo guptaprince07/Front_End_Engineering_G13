@@ -172,10 +172,17 @@ const prompt=require(`prompt-sync`)();
 // }
 // table();
 
+// const fs=require('fs');
+// var filename='sample.txt';
+
+// // const data=fs.readFileSync(filename,{encoding:'utf8'});
+//  const data=fs.readFileSync(filename);
+// console.log(data.toString());
+// //console.log(data);
+
 const fs=require('fs');
 var filename='sample.txt';
+let data="This is inserted via node js!";
 
-// const data=fs.readFileSync(filename,{encoding:'utf8'});
- const data=fs.readFileSync(filename);
-console.log(data.toString());
-//console.log(data);
+fs.writeFileSync(filename,data);
+console.log(`Data written successfully in ${filename}\n`)
