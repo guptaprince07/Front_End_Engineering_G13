@@ -134,12 +134,21 @@ const prompt=require(`prompt-sync`)();
 // let random=Math.floor(Math.random()*arr.length);
 // console.log(arr[random]);
 
-const names=['Ram','krish','Alok','Geeta','devi'];
+const names = ['Ram', 'krish', 'Alok', 'Geeta', 'devi'];
+let count = 0;
 
-setInterval(function(){
-    var rand=Math.floor(Math.random()*names.length)
-    process.stdout.write(`${names[rand]}    \r`);
-},1000);
+const timer = setInterval(function () {
+  const rand = Math.floor(Math.random() * names.length);
+  const name = names[rand];
+  process.stdout.write(`${name}    \r`);
+  if (name === 'Ram') {
+    count++;
+    if (count === 2) {
+      clearInterval(timer);
+      process.stdout.write('\n');
+    }
+  }
+}, 1000);
 
 // const fs=require("fs");
 // function table() {
