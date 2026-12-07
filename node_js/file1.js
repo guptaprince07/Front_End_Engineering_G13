@@ -180,9 +180,20 @@ const prompt=require(`prompt-sync`)();
 // console.log(data.toString());
 // //console.log(data);
 
-const fs=require('fs');
-var filename='sample.txt';
-let data="This is inserted via node js!";
+// const fs=require('fs');
+// var filename='sample.txt';
+// let data="This is inserted via node js!";
 
-fs.writeFileSync(filename,data);
-console.log(`Data written successfully in ${filename}\n`)
+// fs.writeFileSync(filename,data);
+// console.log(`Data written successfully in ${filename}\n`)
+
+const fs = require("fs");
+const filename = "sample.txt";
+const count = Number(prompt("users:"));
+
+let data = "";
+for (let i = 1; i <= count; i++) {
+  data += `user ${i}\n`;
+}
+fs.writeFileSync(filename, data, "utf8");
+console.log(`Data written successfully in ${filename}\n`);
