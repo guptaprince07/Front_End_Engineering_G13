@@ -187,14 +187,25 @@ const prompt=require(`prompt-sync`)();
 // fs.writeFileSync(filename,data);
 // console.log(`Data written successfully in ${filename}\n`)
 
-const fs = require("fs");
-const filename = "sample.txt";
-const count = Number(prompt("users:"));
+// const fs = require("fs");
+// const filename = "sample.txt";
+// const count = Number(prompt("users:"));
 
-let data = "";
-for (let i = 1; i <= count; i++) {
-  data += `user ${i}\n`;
-}
-fs.writeFileSync(filename, data, "utf8",{flag:"a"});
-// fs.writeFileSync(filename, data, "utf8",{flag:"w"});
-console.log(`Data written successfully in ${filename}\n`);
+// let data = "";
+// for (let i = 1; i <= count; i++) {
+//   data += `user ${i}\n`;
+// }
+// fs.writeFileSync(filename, data, "utf8",{flag:"a"});
+// // fs.writeFileSync(filename, data, "utf8",{flag:"w"});
+// console.log(`Data written successfully in ${filename}\n`);
+
+const fs = require("fs");
+const filename = prompt("Enter file name: ").trim();
+const data = prompt("Enter data to append: ");
+
+fs.appendFile(filename, `${data}\n`, "utf8", function (err) {
+  if (err) {
+    throw err;
+  }
+  console.log(`${filename} created successfully!`);
+});
