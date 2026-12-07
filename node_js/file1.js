@@ -134,20 +134,27 @@ const prompt=require(`prompt-sync`)();
 // let random=Math.floor(Math.random()*arr.length);
 // console.log(arr[random]);
 
-const names = ['Ram', 'krish', 'Alok', 'Geeta', 'devi'];
-let count = 0;
+// const names=['Ram','krish','Alok','Geeta','devi'];
 
-const timer = setInterval(function () {
-  const rand = Math.floor(Math.random() * names.length);
-  process.stdout.write(`${name}    \r`);
-  if (names[rand]=== 'Ram') {
-    count++;
-    if (count === 2) {
-      clearInterval(timer);
-      process.stdout.write('\n');
-    }
-  }
-}, 1000);
+// setInterval(function(){
+//     var rand=Math.floor(Math.random()*names.length)
+//     process.stdout.write(`${names[rand]}\r`);
+// },1000);
+
+// const names = ['Ram', 'krish', 'Alok', 'Geeta', 'devi'];
+// let count = 0;
+
+// const timer = setInterval(function () {
+//   const rand = Math.floor(Math.random() * names.length);
+//   process.stdout.write(`${name}    \r`);
+//   if (names[rand]=== 'Ram') {
+//     count++;
+//     if (count === 2) {
+//       clearInterval(timer);
+//       process.stdout.write('\n');
+//     }
+//   }
+// }, 1000);
 
 // const fs=require("fs");
 // function table() {
@@ -164,3 +171,9 @@ const timer = setInterval(function () {
 //   }, 1000);
 // }
 // table();
+
+const fs=require('fs');
+var filename='sample.txt';
+
+const data=fs.readFileSync(filename,{encoding:'utf8'});
+console.log(data);
