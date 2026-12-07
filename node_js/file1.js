@@ -140,3 +140,19 @@ const prompt=require(`prompt-sync`)();
 //     var rand=Math.floor(Math.random()*names.length)
 //     process.stdout.write(`${names[rand]}\r`);
 // },1000);
+
+const fs=require("fs");
+function table() {
+  const num = Number(prompt("enter any number: "));
+  let i = 0;
+
+  const timer = setInterval(() => {
+    if (i > 10) {
+      clearInterval(timer);
+      return;
+    }
+    console.log(`${num} X ${i} = ${num * i}`);
+    i++;
+  }, 1000);
+}
+table();
